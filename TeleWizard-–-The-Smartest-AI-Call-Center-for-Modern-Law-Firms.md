@@ -1,4 +1,4 @@
-![alt](https://i.postimg.cc/VNk4GDxM/ai-vs-human-receptionist-featured-image.jpg)
+![alt](https://telewizard.ai/en/assets/img/telewizard-text.png)
 
 Transform the way your law firm handles client communication with [TeleWizard](https://telewizard.ai/en/), a next-generation AI platform built to deliver fast, reliable, and intelligent call management. Designed specifically for legal professionals, [AI Call Center for Law Firms](https://telewizard.ai/en/) powered by TeleWizard ensures every client is greeted, screened, and guided with unmatched accuracy and efficiency.
 TeleWizard also serves as the [Best Legal Answering Service for Law Firms](https://telewizard.ai/en/), helping attorneys reduce missed calls, streamline intake processes, and maintain 24/7 availability without the cost of hiring additional staff. With seamless automation, personalized call responses, and advanced AI technology, TeleWizard empowers your firm to deliver a professional, consistent client experience—every time.
