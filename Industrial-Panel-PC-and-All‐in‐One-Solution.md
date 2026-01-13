@@ -1,0 +1,3 @@
+![alt](https://i.ibb.co/S4Sz4CxN/6.jpg)
+
+RU-PN21A [industrial panel PC](https://www.indurock.com/product/intel-core-i5-1235u-21-5-inch-windows-11-ip65-fanless-waterproof-industrial-all-in-one-panel-pc/) powered by the Intel® Core™ i5-1235U delivers responsive multitasking and smooth visualization. This [industrial all in one PC](https://www.indurock.com/product/intel-core-i5-1235u-21-5-inch-windows-11-ip65-fanless-waterproof-industrial-all-in-one-panel-pc/) features a 21.5-inch Full HD touchscreen, fanless design for 24/7 operation, and IP65-rated front panel with EMI/ESD protection for long-term industrial reliability.
